@@ -26,6 +26,16 @@ Include Block G in the saved report. Add `**Legitimacy:** {tier}` to the report 
 ## Paso 3 — Generar PDF
 Ejecutar el pipeline completo de `pdf` (leer `modes/pdf.md`).
 
+## Paso 3.5 — Generate Cover Letter (solo si score >= 4.0)
+
+Si el score final es >= 4.0, generar cover letter personalizada:
+
+1. Leer `modes/cover-letter.md` para el pipeline completo
+2. Usar el report (Block B match + Block E personalization) como contexto
+3. Generar HTML con `templates/cover-letter-template.html`
+4. Convertir a PDF con `node generate-pdf.mjs`
+5. Guardar en `output/{company-slug}/{role-slug}/cover-letter-{candidate-slug}-{company-slug}.pdf`
+
 ## Paso 4 — Draft Application Answers (solo si score >= 4.5)
 
 Si el score final es >= 4.5, generar borrador de respuestas para el formulario de aplicación:

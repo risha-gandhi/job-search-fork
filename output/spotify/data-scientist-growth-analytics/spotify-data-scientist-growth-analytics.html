@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Risha Gandhi - CV</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body {
+    font-family: 'Times New Roman', Georgia, serif;
+    font-size: 11pt; line-height: 1.35; color: #000; background: #fff;
+  }
+  .page { width: 8.5in; margin: 0 auto; padding: 0 0 0 0; }
+  .header { text-align: center; padding-top: 8px; margin-bottom: 14px; }
+  .header h1 {
+    font-size: 22pt; font-weight: 700; color: #000;
+    letter-spacing: 0.04em; text-transform: uppercase; margin-bottom: 6px; line-height: 1.15;
+  }
+  .contact-row { font-size: 11pt; color: #000; line-height: 1.4; }
+  .contact-row a { color: #1155cc; text-decoration: underline; }
+  .summary { margin-bottom: 16px; font-size: 11pt; line-height: 1.4; color: #000; }
+  .section { margin-bottom: 14px; }
+  .section-title {
+    font-size: 13.5pt; font-weight: 700; text-transform: uppercase; color: #000;
+    border-bottom: 1.5px solid #000; padding-bottom: 2px; margin-bottom: 8px; line-height: 1.3;
+  }
+  .skills-line { font-size: 11pt; line-height: 1.45; margin-bottom: 1px; }
+  .skills-label { font-weight: 700; }
+  .job { margin-bottom: 14px; }
+  .job-line1 { display: flex; justify-content: space-between; align-items: baseline; line-height: 1.35; }
+  .job-company { font-size: 11pt; font-weight: 700; color: #000; }
+  .job-location { font-size: 11pt; font-weight: 700; color: #000; text-align: right; }
+  .job-line2 { display: flex; justify-content: space-between; align-items: baseline; line-height: 1.35; }
+  .job-role { font-size: 11pt; font-style: italic; color: #000; }
+  .job-period { font-size: 11pt; font-style: italic; color: #000; text-align: right; white-space: nowrap; }
+  .job ul { padding-left: 18px; margin-top: 3px; list-style: none; }
+  .job li {
+    font-size: 11pt; line-height: 1.4; color: #000; margin-bottom: 4px;
+    position: relative; padding-left: 4px;
+  }
+  .job li::before { content: "\25CF"; font-size: 7pt; position: absolute; left: -14px; top: 2.5px; }
+  .edu-item { margin-bottom: 12px; }
+  .edu-degree { font-size: 11pt; color: #000; line-height: 1.4; }
+  .edu-details { font-size: 11pt; color: #000; line-height: 1.4; }
+  @media print { body { -webkit-print-color-adjust: exact; print-color-adjust: exact; } .page { padding: 0 0 0 0; } }
+  .avoid-break { break-inside: avoid; page-break-inside: avoid; }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <div class="header">
+    <h1>Risha Gandhi</h1>
+    <div class="contact-row">
+      New York, NY &middot; <a href="mailto:rishagandhi24@gmail.com">rishagandhi24@gmail.com</a> &middot; (206)-600-8315 &middot; <a href="https://linkedin.com/in/risha-gandhi/">linkedin.com/in/risha-gandhi/</a>
+    </div>
+  </div>
+
+  <div class="summary">
+    Growth and subscription analytics leader with 5+ years driving data-informed decisions across global organizations. Expertise in experimentation, paid media ROI measurement, and scalable analytics infrastructure using SQL, Python, and modern data tools. Track record analyzing marketing performance, building attribution frameworks, and quantifying incremental lift through regression modeling and hypothesis testing - delivering $25M+ measurable business impact.
+  </div>
+
+  <div class="section">
+    <div class="section-title">Technical Skills</div>
+    <div class="skills-line"><span class="skills-label">Data & Analytics:</span> SQL (Snowflake, Databricks), dbt, Git, Python (statistical modeling, regression, classification, time-series forecasting), R, Stata, Microsoft Excel (Advanced)</div>
+    <div class="skills-line"><span class="skills-label">Visualization & BI:</span> Tableau, PowerBI, Looker, Alteryx</div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">Experience</div>
+
+    <div class="job">
+      <div class="job-line1">
+        <span class="job-company">iCapital</span>
+        <span class="job-location">New York, NY</span>
+      </div>
+      <div class="job-line2">
+        <span class="job-role">Assistant Vice President, Business Intelligence Engineering</span>
+        <span class="job-period">January 2026 - Present</span>
+      </div>
+      <ul>
+        <li>Designed a firmwide revenue analytics dashboard covering ~1,600 funds across 600 asset managers (~$300B platform assets), consolidating multi-source data into a unified Snowflake model (dbt + SQL) with Tableau drill-downs across business line, region, and wealth manager dimensions</li>
+        <li>Co-developed automated revenue allocation logic to distribute fund-level revenue to investor and wealth manager levels based on commitment share, replacing a manual Excel process and saving ~40 hours/month while improving reporting accuracy for Corporate Finance</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <div class="job-line1">
+        <span class="job-company">Warner Music Group</span>
+        <span class="job-location">New York, NY</span>
+      </div>
+      <div class="job-line2">
+        <span class="job-role">Director, Business Intelligence</span>
+        <span class="job-period">July 2022 - December 2025</span>
+      </div>
+      <ul>
+        <li>Led large-scale ROI analysis of Spotify's Discovery Mode (20M+ rows) using regression modeling and hypothesis testing to quantify incremental revenue lift and adoption thresholds; established profitability benchmarks tracked through dashboards - driving >$25M incremental revenue and ~1% market share gain</li>
+        <li>Built a targeting tool optimizing paid media spend on Meta across 20+ markets based on monetization potential; analyzed conversion rates and engagement patterns through segmentation testing to guide campaign prioritization and resource decisions</li>
+        <li>Built automated global revenue reporting (Snowflake + Tableau) with a two-month forecast (&plusmn;5% variance) tracking subscriber acquisition, retention, and regional performance; informed CEO-led business reviews contributing to +7% revenue and +8.5% streaming growth in Q3 FY'25</li>
+        <li>Built and scaled the BI function (2 direct reports); standardized KPIs and implemented self-service reporting reducing ad hoc turnaround by 20% through AI-assisted workflows</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <div class="job-line1">
+        <span class="job-company">Liberty Mutual Insurance</span>
+        <span class="job-location">Remote, India</span>
+      </div>
+      <div class="job-line2">
+        <span class="job-role">Research Analyst, Global Business Services</span>
+        <span class="job-period">January 2021 - May 2021</span>
+      </div>
+      <ul>
+        <li>Designed and automated executive dashboards (Snowflake + PowerBI) for 250+ stakeholders, synthesizing operational metrics for quarterly business reviews guiding vendor partnership and sourcing strategy</li>
+        <li>Performed market, risk, and vendor benchmarking analyses across IT and supply chain outsourcing, identifying strategies that reduced costs by 15%</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">Education</div>
+    <div class="edu-item">
+      <div class="job-line1">
+        <span class="job-company">University of Washington</span>
+        <span class="job-location">Seattle, WA</span>
+      </div>
+      <div class="edu-degree">Master of Science in Business Analytics</div>
+      <div class="edu-details">Judith M. Runstad Wells Fargo Women's Roundtable Scholarship</div>
+    </div>
+    <div class="edu-item">
+      <div class="job-line1">
+        <span class="job-company">University of Nebraska-Lincoln</span>
+        <span class="job-location">Lincoln, NE</span>
+      </div>
+      <div class="edu-degree">Bachelor of Arts in Economics</div>
+      <div class="edu-details">Dean's List &middot; International Achievement Scholarship &middot; Minors: Business Administration, Entrepreneurship, Psychology, Communication Studies</div>
+    </div>
+  </div>
+
+</div>
+</body>
+</html>

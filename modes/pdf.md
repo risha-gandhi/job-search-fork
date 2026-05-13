@@ -18,8 +18,8 @@
 12. Genera HTML completo desde template + contenido personalizado
 13. Lee `name` de `config/profile.yml` → normaliza a kebab-case lowercase (e.g. "John Doe" → "john-doe") → `{candidate}`
 14. Escribe HTML a `/tmp/cv-{candidate}-{company}.html`
-15. Ejecuta: `node generate-pdf.mjs /tmp/cv-{candidate}-{company}.html output/cv-{candidate}-{company}-{YYYY-MM-DD}.pdf --format={letter|a4}`
-15. Reporta: ruta del PDF, nº páginas, % cobertura de keywords
+15. Ejecuta: `node generate-pdf.mjs /tmp/cv-{candidate}-{company}.html cv-{candidate}-{company}-{YYYY-MM-DD}.pdf --format={letter|a4} --output-dir=output/{company-slug}/{role-slug}/`
+16. Reporta: ruta del PDF, nº páginas, % cobertura de keywords
 
 ## Reglas ATS (parseo limpio)
 
@@ -31,26 +31,31 @@
 - Sin tablas anidadas
 - Keywords del JD distribuidas: Summary (top 5), primer bullet de cada rol, Skills section
 
-## Diseño del PDF
+## Diseño del PDF (USER PREFERRED FORMAT — ALWAYS USE THIS)
 
-- **Fonts**: Space Grotesk (headings, 600-700) + DM Sans (body, 400-500)
-- **Fonts self-hosted**: `fonts/`
-- **Header**: nombre en Space Grotesk 24px bold + línea gradiente `linear-gradient(to right, hsl(187,74%,32%), hsl(270,70%,45%))` 2px + fila de contacto
-- **Section headers**: Space Grotesk 13px, uppercase, letter-spacing 0.05em, color cyan primary
-- **Body**: DM Sans 11px, line-height 1.5
-- **Company names**: color accent purple `hsl(270,70%,45%)`
-- **Márgenes**: 0.6in
-- **Background**: blanco puro
+**CRITICAL: Use `templates/cv-template-preferred.html`, NOT `cv-template.html`. The preferred template is B&W Times New Roman, single page, no sidebars/gradients/colors.**
 
-## Orden de secciones (optimizado "6-second recruiter scan")
+- **Font family**: Times New Roman (serif), B&W only
+- **Body**: 13.5px, line-height 1.3
+- **Name (H1)**: 28px bold uppercase, letter-spacing 0.02em, centered
+- **Contact row**: 13.5px, centered, dot-separated (Location · Email · Phone · LinkedIn). Links underlined, black.
+- **Summary**: 13.5px, line-height 1.35, plain paragraph below contact, NO section header. Cap at 4 lines.
+- **Section headers** (TECHNICAL SKILLS / EXPERIENCE / EDUCATION): 15.5px bold uppercase, 1.5px bottom border, letter-spacing 0.03em
+- **Skills rows**: 13.5px with bold category label ("Data & Analytics:", "Visualization & BI:")
+- **Company name**: 13.5px bold left; **Location**: 13.5px bold right
+- **Job title**: 13.5px italic left; **Dates**: 13.5px italic right
+- **Bullets**: 13px disc, line-height 1.3, padding-left 20px
+- **Education school**: 13.5px italic; **degree/details**: 13px; large 18px gap between universities
+- **Page padding**: 0.2in top, 0in left/right, 0.15in bottom
+- **NO** colors, gradients, sidebars, competency grids, projects sections, em dashes
 
-1. Header (nombre grande, gradiente, contacto, link portfolio)
-2. Professional Summary (3-4 líneas, keyword-dense)
-3. Core Competencies (6-8 keyword phrases en flex-grid)
-4. Work Experience (cronológico inverso)
-5. Projects (top 3-4 más relevantes)
-6. Education & Certifications
-7. Skills (idiomas + técnicos)
+## Orden de secciones (4 sections only)
+
+1. Header (NAME centered uppercase + contact row)
+2. Summary (plain paragraph, 4 lines max)
+3. TECHNICAL SKILLS (2 rows max: Data & Analytics / Visualization & BI)
+4. EXPERIENCE (reverse chronological: iCapital → WMG → Liberty Mutual)
+5. EDUCATION (UW Seattle → UNL with large gap)
 
 ## Estrategia de keyword injection (ético, basado en verdad)
 
@@ -63,33 +68,47 @@ Ejemplos de reformulación legítima:
 
 ## Template HTML
 
-Usar el template en `cv-template.html`. Reemplazar los placeholders `{{...}}` con contenido personalizado:
+**ALWAYS use `templates/cv-template-preferred.html`** (NOT `cv-template.html` — that's the old career-ops default).
+
+Reemplazar placeholders `{{...}}` con contenido personalizado:
 
 | Placeholder | Contenido |
 |-------------|-----------|
-| `{{LANG}}` | `en` o `es` |
-| `{{PAGE_WIDTH}}` | `8.5in` (letter) o `210mm` (A4) |
-| `{{NAME}}` | (from profile.yml) |
-| `{{EMAIL}}` | (from profile.yml) |
-| `{{LINKEDIN_URL}}` | [from profile.yml] |
-| `{{LINKEDIN_DISPLAY}}` | [from profile.yml] |
-| `{{PORTFOLIO_URL}}` | [from profile.yml] (o /es según idioma) |
-| `{{PORTFOLIO_DISPLAY}}` | [from profile.yml] (o /es según idioma) |
-| `{{LOCATION}}` | [from profile.yml] |
-| `{{SECTION_SUMMARY}}` | Professional Summary / Resumen Profesional |
-| `{{SUMMARY_TEXT}}` | Summary personalizado con keywords |
-| `{{SECTION_COMPETENCIES}}` | Core Competencies / Competencias Core |
-| `{{COMPETENCIES}}` | `<span class="competency-tag">keyword</span>` × 6-8 |
-| `{{SECTION_EXPERIENCE}}` | Work Experience / Experiencia Laboral |
-| `{{EXPERIENCE}}` | HTML de cada trabajo con bullets reordenados |
-| `{{SECTION_PROJECTS}}` | Projects / Proyectos |
-| `{{PROJECTS}}` | HTML de top 3-4 proyectos |
-| `{{SECTION_EDUCATION}}` | Education / Formación |
-| `{{EDUCATION}}` | HTML de educación |
-| `{{SECTION_CERTIFICATIONS}}` | Certifications / Certificaciones |
-| `{{CERTIFICATIONS}}` | HTML de certificaciones |
-| `{{SECTION_SKILLS}}` | Skills / Competencias |
-| `{{SKILLS}}` | HTML de skills |
+| `{{LANG}}` | `en` |
+| `{{PAGE_WIDTH}}` | `8.5in` (letter — always letter for US) |
+| `{{NAME}}` | `RISHA GANDHI` (uppercase) |
+| `{{EMAIL}}` | `rishagandhi24@gmail.com` |
+| `{{PHONE}}` | `(206)-600-8315` |
+| `{{LOCATION}}` | `New York, NY` |
+| `{{LINKEDIN_URL}}` | `https://linkedin.com/in/risha-gandhi/` |
+| `{{LINKEDIN_DISPLAY}}` | `linkedin.com/in/risha-gandhi/` |
+| `{{SUMMARY_TEXT}}` | 4-line max summary, tailored to role |
+| `{{SKILLS}}` | 2 `<div class="skills-row">` rows (Data & Analytics + Visualization & BI) |
+| `{{EXPERIENCE}}` | HTML for iCapital + WMG + Liberty Mutual (each with `.job` wrapper) |
+| `{{EDUCATION}}` | HTML for UW Seattle + UNL (each with `.edu-entry` wrapper) |
+
+**Experience job block structure:**
+```html
+<div class="job">
+  <div class="job-header"><span class="company-name">COMPANY</span><span class="company-location">LOCATION</span></div>
+  <div class="job-title-row"><span class="job-title">TITLE</span><span class="job-dates">DATES</span></div>
+  <ul class="job-bullets"><li>BULLET</li>...</ul>
+</div>
+```
+
+**Education entry structure:**
+```html
+<div class="edu-entry">
+  <div class="edu-school">SCHOOL NAME</div>
+  <div class="edu-degree">DEGREE (HONORS)</div>
+  <div class="edu-details">OPTIONAL EXTRA LINE (e.g. minors)</div>
+</div>
+```
+
+**Skills row structure:**
+```html
+<div class="skills-row"><span class="skills-label">CATEGORY:</span> VALUES</div>
+```
 
 ## Canva CV Generation (optional)
 

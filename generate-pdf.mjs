@@ -74,16 +74,27 @@ async function generatePDF() {
   const args = process.argv.slice(2);
 
   // Parse arguments
-  let inputPath, outputPath, format = 'a4';
+  let inputPath, outputPath, format = 'a4', outputDir = null;
 
   for (const arg of args) {
     if (arg.startsWith('--format=')) {
       format = arg.split('=')[1].toLowerCase();
+    } else if (arg.startsWith('--output-dir=')) {
+      outputDir = arg.split('=')[1];
     } else if (!inputPath) {
       inputPath = arg;
     } else if (!outputPath) {
       outputPath = arg;
     }
+  }
+
+  // If --output-dir is specified, move the output file into that directory
+  if (outputDir && outputPath) {
+    const { basename } = await import('path');
+    const { mkdir } = await import('fs/promises');
+    outputDir = resolve(outputDir);
+    await mkdir(outputDir, { recursive: true });
+    outputPath = resolve(outputDir, basename(outputPath));
   }
 
   if (!inputPath || !outputPath) {
@@ -147,9 +158,9 @@ async function generatePDF() {
       format: format,
       printBackground: true,
       margin: {
-        top: '0.6in',
+        top: '0.45in',
         right: '0.6in',
-        bottom: '0.6in',
+        bottom: '0.45in',
         left: '0.6in',
       },
       preferCSSPageSize: false,

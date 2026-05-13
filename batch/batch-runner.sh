@@ -466,8 +466,8 @@ main() {
     # Guard against non-numeric id values
     [[ "$id" =~ ^[0-9]+$ ]] || continue
 
-    # Skip if before start-from
-    if (( id < START_FROM )); then
+    # Skip if before start-from (use 10# to force base-10, avoiding octal on zero-padded IDs like 008)
+    if (( 10#$id < 10#$START_FROM )); then
       continue
     fi
 

@@ -320,6 +320,19 @@ if (!DRY_RUN) {
 console.log(`\n📊 Summary: +${added} added, 🔄${updated} updated, ⏭️${skipped} skipped`);
 if (DRY_RUN) console.log('(dry-run — no changes written)');
 
+// Auto-export to Excel after merge
+if (!DRY_RUN && (added > 0 || updated > 0)) {
+  const excelScript = join(CAREER_OPS, 'export-excel.mjs');
+  if (existsSync(excelScript)) {
+    console.log('\n📊 Auto-exporting to Excel...');
+    try {
+      execFileSync('node', [excelScript], { stdio: 'inherit', cwd: CAREER_OPS });
+    } catch (e) {
+      console.warn('⚠️  Excel export failed (non-fatal):', e.message);
+    }
+  }
+}
+
 // Optional verify
 if (VERIFY && !DRY_RUN) {
   console.log('\n--- Running verification ---');

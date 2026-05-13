@@ -1,0 +1,87 @@
+# Career-Ops Profile Configuration
+
+candidate:
+  full_name: "Risha Gandhi"
+  email: "rishagandhi24@gmail.com"
+  phone: "(206)-600-8315"
+  location: "New York, NY"
+  linkedin: "linkedin.com/in/risha-gandhi"
+  # portfolio_url:
+  # github:
+  # twitter:
+
+target_roles:
+  primary:
+    - "Analytics Manager / Lead"
+    - "Senior Business Intelligence Manager"
+    - "Strategy & Analytics Manager"
+  archetypes:
+    - name: "Analytics / BI"
+      level: "Manager/Director"
+      fit: "primary"
+    - name: "Strategy & Analytics"
+      level: "Manager/Director"
+      fit: "primary"
+    - name: "Revenue Operations / Analytics"
+      level: "Manager/Director"
+      fit: "primary"
+    - name: "Product Analytics"
+      level: "Manager/Senior"
+      fit: "primary"
+    - name: "Financial Strategy & Analytics"
+      level: "AVP/Manager"
+      fit: "secondary"
+    - name: "GTM Strategy & Ops (with analytics)"
+      level: "Manager/Director"
+      fit: "secondary"
+    - name: "Chief of Staff"
+      level: "Mid-Senior"
+      fit: "adjacent"
+    - name: "GTM Strategy (pure)"
+      level: "Manager"
+      fit: "adjacent"
+    - name: "Strategy & Ops (pure)"
+      level: "Manager"
+      fit: "adjacent"
+
+narrative:
+  headline: "Analytics leader who builds the reporting infrastructure and executive insights that drive strategic decisions — bridging technical data systems and business-facing stakeholders"
+  exit_story: "Built and led the BI function at Warner Music from scratch, then moved to fintech (iCapital) to apply those skills to financial data. Looking for a role that pairs analytical depth with strategic and operational impact — ideally at a company with meaningful purpose."
+  superpowers:
+    - "Building analytics infrastructure from zero (Snowflake + dbt + Tableau) that executives actually use"
+    - "Translating between technical and non-technical audiences — equally fluent with Data Engineering and C-suite stakeholders"
+    - "Turning ambiguous business questions into measurable frameworks with clear ROI ($25M+ proven impact)"
+    - "Scaling teams and processes — hired and managed direct reports, standardized KPIs, built self-service reporting"
+    - "Cross-functional influence — partnered across marketing, finance, commercial, and engineering to align on metrics and priorities"
+  proof_points:
+    - name: "Spotify Discovery Mode Analysis"
+      url: ""
+      hero_metric: ">$25M incremental revenue and ~1% market share gain via regression modeling on 20M+ rows"
+    - name: "Global Revenue Reporting Infrastructure"
+      url: ""
+      hero_metric: "+7% total revenue, +8.5% subscription streaming growth; ±5% forecast accuracy"
+    - name: "Firmwide Revenue Analytics Platform (iCapital)"
+      url: ""
+      hero_metric: "~1,600 funds, 600 asset managers, ~$300B platform assets consolidated into unified model"
+    - name: "Revenue Allocation Automation"
+      url: ""
+      hero_metric: "~40 hours/month saved replacing manual Excel-based process"
+    - name: "Marketing Spend Allocation Tool"
+      url: ""
+      hero_metric: "Optimized paid media across 20+ international markets via segmentation modeling"
+
+compensation:
+  target_range: "$160K-220K+"
+  currency: "USD"
+  minimum: "$160K"
+  location_flexibility: "Hybrid preferred. Open to remote, on-site, or flexible arrangements. NYC preferred, open to major US cities or London. Would consider Europe or other established countries for the right opportunity."
+
+location:
+  country: "United States"
+  city: "New York"
+  timezone: "EST"
+  visa_status: "H-1B (requires sponsorship for new employer)"
+  secondary_locations:
+    - "London, UK"
+    - "Major US cities"
+    - "Europe (selective)"

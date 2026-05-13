@@ -1,0 +1,247 @@
+# Pipeline
+
+## Pendientes
+
+- [ ] https://job-boards.greenhouse.io/anthropic/jobs/5184585008 | Anthropic | Analytics, Finance & Strategy
+- [ ] https://job-boards.greenhouse.io/anthropic/jobs/5184594008 | Anthropic | Data Scientist, Finance Forecasting
+- [ ] https://job-boards.greenhouse.io/anthropic/jobs/5169101008 | Anthropic | Head of Enterprise Marketing Strategy & Analytics
+- [ ] https://job-boards.greenhouse.io/anthropic/jobs/5121572008 | Anthropic | GTM Strategy & Operations (Enterprise), DACH
+- [ ] https://job-boards.greenhouse.io/anthropic/jobs/5005519008 | Anthropic | GTM Strategy & Operations (Enterprise) - EMEA
+- [ ] https://job-boards.greenhouse.io/anthropic/jobs/5017273008 | Anthropic | Corporate Finance & Strategy, Planning & Reporting
+- [ ] https://job-boards.greenhouse.io/anthropic/jobs/5069207008 | Anthropic | Financial Reporting Accountant
+
+- [ ] https://explore.jobs.netflix.net/careers/job/790314732912 | Netflix | Analytics Engineer 5 - Ads Revenue Analytics
+- [ ] https://explore.jobs.netflix.net/careers/job/790313792322 | Netflix | Analytics Engineer 5 - Content Applied Science and Analytics
+- [ ] https://explore.jobs.netflix.net/careers/job/790314766960 | Netflix | Compensation Analytics Partner - APAC
+- [ ] https://explore.jobs.netflix.net/careers/job/790314349156 | Netflix | Analytics Engineer 5 - Ads
+- [ ] https://explore.jobs.netflix.net/careers/job/790313501564 | Netflix | Senior Analytics Engineer (L5) - Ads Supply & Decisioning
+- [ ] https://explore.jobs.netflix.net/careers/job/790313223367 | Netflix | Associate, Content Analytics, Finance & Strategy - APAC
+- [ ] https://explore.jobs.netflix.net/careers/job/790303238141 | Netflix | Analytics Engineer 5 - Media Science Data Science & Engineering
+- [ ] https://explore.jobs.netflix.net/careers/job/790315066555 | Netflix | Analytics Engineer 5 - Ads Reporting & Metric Standards
+- [ ] https://explore.jobs.netflix.net/careers/job/790314082175 | Netflix | Manager, Payment Strategy, Planning & Analytics - LATAM
+- [ ] https://explore.jobs.netflix.net/careers/job/790314969162 | Netflix | Program Analyst, FPO Strategic Operations
+- [ ] https://explore.jobs.netflix.net/careers/job/790313736490 | Netflix | Data Analyst, Production Finance Operations & Innovation
+- [ ] https://explore.jobs.netflix.net/careers/job/790312816784 | Netflix | Data Analyst, EMEA Production Finance
+- [ ] https://explore.jobs.netflix.net/careers/job/790315116528 | Netflix | Associate, FP&A, P&T Central Team
+- [ ] https://explore.jobs.netflix.net/careers/job/790313723456 | Netflix | Ads Central Operations Sr. Associate, Revenue Analytics & Insights
+- [ ] https://explore.jobs.netflix.net/careers/job/790313513147 | Netflix | Director, Games FP&A
+
+- [ ] https://job-boards.eu.greenhouse.io/polyai/jobs/4828275101 | PolyAI | Senior Manager, GTM Systems 
+- [ ] https://job-boards.eu.greenhouse.io/parloa/jobs/4826898101 | Parloa | Senior Data Analyst 
+- [ ] https://job-boards.greenhouse.io/intercom/jobs/7814380 | Intercom | Principal Engineer - Go-To-Market
+- [ ] https://job-boards.greenhouse.io/intercom/jobs/7808050 | Intercom | Senior Analytics Engineer
+- [ ] https://job-boards.greenhouse.io/intercom/jobs/6317929 | Intercom | Senior Data Scientist - Product Analytics
+- [ ] https://job-boards.greenhouse.io/intercom/jobs/7851785 | Intercom | Senior GTM Data Analyst
+- [ ] https://job-boards.greenhouse.io/intercom/jobs/7441053 | Intercom | Senior GTM Enablement Manager, Operations
+- [ ] https://job-boards.greenhouse.io/intercom/jobs/7441074 | Intercom | Senior GTM Product Enablement Manager
+- [ ] https://job-boards.greenhouse.io/anthropic/jobs/5074052008 | Anthropic | Commercial Counsel, GTM
+- [ ] https://job-boards.greenhouse.io/anthropic/jobs/5202386008 | Anthropic | Finance & Strategy, GTM (ASEAN)
+- [ ] https://job-boards.greenhouse.io/anthropic/jobs/5135964008 | Anthropic | Finance & Strategy, GTM - India
+- [ ] https://job-boards.greenhouse.io/anthropic/jobs/5079133008 | Anthropic | Finance & Strategy, GTM - Korea
+- [ ] https://job-boards.greenhouse.io/anthropic/jobs/5194894008 | Anthropic | Finance & Strategy, GTM Public Sector
+- [ ] https://job-boards.greenhouse.io/anthropic/jobs/5211222008 | Anthropic | GTM Engineer
+- [ ] https://job-boards.greenhouse.io/anthropic/jobs/5139423008 | Anthropic | GTM Strategy & Operations, Enterprise Business Partner
+- [ ] https://job-boards.greenhouse.io/anthropic/jobs/5209661008 | Anthropic | Manager, Commercial Counsel, GTM
+- [ ] https://job-boards.greenhouse.io/anthropic/jobs/5139654008 | Anthropic | Research Lead, Training Insights
+- [ ] https://job-boards.greenhouse.io/anthropic/jobs/5175013008 | Anthropic | Strategic Operations Manager, Claude Marketplace
+- [ ] https://job-boards.greenhouse.io/anthropic/jobs/5202462008 | Anthropic | Workforce Planning Lead, People Analytics
+- [ ] https://job-boards.greenhouse.io/airtable/jobs/8434287002 | Airtable | AI Analytics Engineer (AI & Analytics Platform)
+- [ ] https://job-boards.greenhouse.io/airtable/jobs/8470036002 | Airtable | AI Analytics Engineer (Business Analytics)
+- [ ] https://job-boards.greenhouse.io/airtable/jobs/8434307002 | Airtable | AI Analytics Engineer (Marketing Analytics)
+- [ ] https://jobs.ashbyhq.com/vapi/202bbcae-46eb-4dfc-abe2-d416685291b6 | Vapi | GTM Recruiter
+- [ ] https://jobs.ashbyhq.com/vapi/7163c962-7710-4437-b7b5-2ea949f01754 | Vapi | Head of Revenue Operations
+- [ ] https://jobs.ashbyhq.com/deepgram/3faa8232-6c6f-4b97-9b00-033175fa2285 | Deepgram | GTM Enablement Manager
+- [ ] https://jobs.ashbyhq.com/deepgram/0cad835e-c581-4735-8e8f-b9f1f7107b10 | Deepgram | Revenue Operations Analyst
+- [ ] https://jobs.ashbyhq.com/deepgram/b12e1b24-8df5-4900-929f-1d58ef6d4e0e | Deepgram | GTM Engineer
+- [ ] https://job-boards.greenhouse.io/vercel/jobs/5676402004 | Vercel | Director, Technical Accounting & Financial Reporting
+- [ ] https://job-boards.greenhouse.io/vercel/jobs/5833515004 | Vercel | FP&A Manager, R&D & G&A
+- [ ] https://job-boards.greenhouse.io/vercel/jobs/5777645004 | Vercel | GTM Engineer 
+- [ ] https://jobs.ashbyhq.com/elevenlabs/b3700233-a7b6-4454-ada0-9474630e92be | ElevenLabs | GTM Enablement - Outbound
+- [ ] https://jobs.ashbyhq.com/elevenlabs/2f121da5-8c9a-401a-9332-3156c5d33113 | ElevenLabs | GTM Enablement - Partnerships Lead
+- [ ] https://jobs.ashbyhq.com/elevenlabs/0f27b962-8ff2-4e1b-b138-769a50391800 | ElevenLabs | GTM Agentic Enablement Lead
+- [ ] https://jobs.ashbyhq.com/elevenlabs/eee2abfb-bd2f-410d-a339-3923e9c95043 | ElevenLabs | GTM Enablement - Expansion
+- [ ] https://jobs.ashbyhq.com/elevenlabs/e988d8ca-08f4-484a-943a-0e5ed5b215ef | ElevenLabs | GTM Recruiter 
+- [ ] https://job-boards.greenhouse.io/gleanwork/jobs/4653829005 | Glean | GTM Onboarding & Readiness Manager
+- [ ] https://job-boards.greenhouse.io/gleanwork/jobs/4674234005 | Glean | GTM Strategic Finance Manager
+- [ ] https://jobs.ashbyhq.com/sierra/39e15cc4-a16e-4ddb-b609-a345e2dd67c8 | Sierra | Pricing Strategy and Operations
+- [ ] https://jobs.ashbyhq.com/sierra/1c991675-099f-49dd-9b9b-bd3c9111e65c | Sierra | GTM Systems Administrator
+- [ ] https://jobs.ashbyhq.com/sierra/21a4df49-1b95-4fe9-b375-af6cf69c0812 | Sierra | GTM Operations Analyst
+- [ ] https://jobs.ashbyhq.com/sierra/85e1d0f9-e0d5-4a82-9b30-fa4372e32872 | Sierra | GTM Operations Analyst, Agent Development
+- [ ] https://jobs.ashbyhq.com/sierra/8023c5e9-5622-4f50-b3ba-0690a60e4cb2 | Sierra | GTM Strategy & Operations
+- [ ] https://job-boards.greenhouse.io/arizeai/jobs/5970007004 | Arize AI | Vice President of Revenue Operations
+- [ ] https://jobs.ashbyhq.com/n8n/a259b31d-3df5-4bc0-9feb-865e85016fba | n8n | GTM (German-speaking) Talent Pool
+- [ ] https://jobs.ashbyhq.com/zapier/e2047de6-8f3c-4e22-92ad-256fd540b7e7 | Zapier | GTM at Zapier
+- [ ] https://jobs.ashbyhq.com/langchain/32c6fe13-76e0-49a2-849d-991014416987 | LangChain | GTM Engineer
+- [ ] https://jobs.ashbyhq.com/langchain/1a588677-0507-45a4-8a14-506e89d2444f | LangChain | Senior GTM Recruiter (UK)
+- [ ] https://jobs.ashbyhq.com/cohere/a3a69960-3c85-4b11-b9b7-d4056d406c2e | Cohere | Business Operations Lead
+- [ ] https://jobs.ashbyhq.com/cohere/880ccfde-891b-459a-8b81-a5e270eb8691 | Cohere | Director of SEC Reporting and Technical Accounting
+- [ ] https://jobs.ashbyhq.com/cohere/5139acd7-3429-483e-9984-040bd799e8a0 | Cohere | Chief of Staff
+- [ ] https://jobs.ashbyhq.com/AlephAlpha/585a5b85-615d-455e-abc7-6f012fa8f4e5 | Aleph Alpha | Chief of Staff to the CRO (f/m/d)
+- [ ] https://jobs.ashbyhq.com/DeepL/d76e8fbf-19f4-495b-9e2a-55b7a7ef3fa6 | DeepL | Product GTM Specialist - DeepL Voice
+- [ ] https://job-boards.greenhouse.io/blackforestlabs/jobs/5099226008 | Black Forest Labs | Strategic Finance/FP&A
+- [ ] https://helsing.ai/jobs/4745179101?gh_jid=4745179101 | Helsing | FP&A Team Lead
+- [ ] https://job-boards.greenhouse.io/celonis/jobs/7627647003?gh_jid=7627647003 | Celonis | Associate Value Engineer (AI-Driven Data Science & Analytics) - Orbit Program
+- [ ] https://job-boards.greenhouse.io/celonis/jobs/7594944003?gh_jid=7594944003 | Celonis | Senior Consultant - Data Analytics and Supply Chain Transformation
+- [ ] https://job-boards.greenhouse.io/celonis/jobs/7661697003?gh_jid=7661697003 | Celonis | Senior Management & Technology Consultant - AI & Process Analytics
+- [ ] https://job-boards.greenhouse.io/celonis/jobs/7683575003?gh_jid=7683575003 | Celonis | Senior Management & Technology Consultant - AI & Process Analytics (Public Sector)
+- [ ] https://getyourguide.careers/jobs/7548475?gh_jid=7548475 | GetYourGuide | Senior Analytics Manager, Supply 
+- [ ] https://getyourguide.careers/jobs/7867343?gh_jid=7867343 | GetYourGuide | Senior Business Operations Manager - AM Operations Planning & Performance
+- [ ] https://getyourguide.careers/jobs/7588318?gh_jid=7588318 | GetYourGuide | Senior Business Operations Manager - Price and Commission Operations
+- [ ] https://getyourguide.careers/jobs/7588314?gh_jid=7588314 | GetYourGuide | Senior Business Operations & Strategy Manager – (Key) Account Management Operations & Enablement
+- [ ] https://getyourguide.careers/jobs/7668004?gh_jid=7668004 | GetYourGuide | Senior Business Operations & Strategy Manager - Pricing Strategy
+- [ ] https://getyourguide.careers/jobs/7681938?gh_jid=7681938 | GetYourGuide | Senior Commercial Strategy Manager, New Verticals
+- [ ] https://getyourguide.careers/jobs/7585609?gh_jid=7585609 | GetYourGuide | Senior Decision Scientist, Product Analytics
+- [ ] https://getyourguide.careers/jobs/7668008?gh_jid=7668008 | GetYourGuide | Senior Go-to-Market Manager, New Categories
+- [ ] https://getyourguide.careers/jobs/7588316?gh_jid=7588316 | GetYourGuide | Senior Team Lead, Business Operations & Strategy
+- [ ] https://getyourguide.careers/jobs/7618822?gh_jid=7618822 | GetYourGuide | Staff Data Analyst, Marketing Analytics
+- [ ] https://getyourguide.careers/jobs/7557525?gh_jid=7557525 | GetYourGuide | Tax Reporting Senior Manager
+- [ ] https://job-boards.greenhouse.io/contentful/jobs/7544101 | Contentful | Analytics Engineer
+- [ ] https://job-boards.greenhouse.io/contentful/jobs/7560356 | Contentful | Senior Business Intelligence Analyst
+- [ ] https://careers.hellofresh.com/global/en/job/7522583?gh_jid=7522583 | HelloFresh | Associate Director FP&A (f/m/x)
+- [ ] https://careers.hellofresh.com/global/en/job/7601339?gh_jid=7601339 | HelloFresh | Data Analyst
+- [ ] https://careers.hellofresh.com/global/en/job/7614088?gh_jid=7614088 | HelloFresh | Growth Analytics Manager, Factor US
+- [ ] https://careers.hellofresh.com/global/en/job/7830944?gh_jid=7830944 | HelloFresh | Head of Analytics & Performance (M/F/X)
+- [ ] https://careers.hellofresh.com/global/en/job/7387627?gh_jid=7387627 | HelloFresh | [HelloConnect] Product Data Analyst (SQL/Python)
+- [ ] https://careers.hellofresh.com/global/en/job/7896431?gh_jid=7896431 | HelloFresh | Product Strategy Manager
+- [ ] https://careers.hellofresh.com/global/en/job/7882306?gh_jid=7882306 | HelloFresh | Senior CRM Strategy Manager - Reactivations (all genders)
+- [ ] https://careers.hellofresh.com/global/en/job/7839748?gh_jid=7839748 | HelloFresh | Senior Growth Strategy Manager
+- [ ] https://careers.hellofresh.com/global/en/job/7687802?gh_jid=7687802 | HelloFresh | Senior Manager, Commercial Strategy and Analytics
+- [ ] https://careers.hellofresh.com/global/en/job/7882926?gh_jid=7882926 | HelloFresh | Senior Strategy Manager
+- [ ] https://careers.hellofresh.com/global/en/job/7722078?gh_jid=7722078 | HelloFresh | Staff Analytics Engineer, Growth
+- [ ] https://n26.com/en-eu/careers/positions/7866493?gh_jid=7866493 | N26 | Data Analytics Manager - Everyday Banking
+- [ ] https://n26.com/en-eu/careers/positions/7745709?gh_jid=7745709 | N26 | Data Analytics Manager - Financial Empowerment  
+- [ ] https://n26.com/en-eu/careers/positions/7369434?gh_jid=7369434 | N26 | Director of Accounting & Reporting
+- [ ] https://n26.com/en-eu/careers/positions/7861428?gh_jid=7861428 | N26 | Product Manager - Data Governance & Analytics Engineering
+- [ ] https://n26.com/en-eu/careers/positions/7646172?gh_jid=7646172 | N26 | Regulatory Reporting Manager (German fluent, remote contract in Germany or Spain)
+- [ ] https://n26.com/en-eu/careers/positions/7710029?gh_jid=7710029 | N26 | WFM Forecasting Expert
+- [ ] https://traderepublic.com/en-de/about?jobId=6589276003&gh_jid=6589276003 | Trade Republic | Analytics Engineer  (Berlin)
+- [ ] https://traderepublic.com/en-de/about?jobId=7626425003&gh_jid=7626425003 | Trade Republic | Analytics Engineering (London) 
+- [ ] https://traderepublic.com/en-de/about?jobId=7623520003&gh_jid=7623520003 | Trade Republic | Analytics Engineering (Paris) 
+- [ ] https://sumup.com/careers/positions/8529492002?gh_jid=8529492002 | SumUp | Analytics Engineer
+- [ ] https://sumup.com/careers/positions/8456557002?gh_jid=8456557002 | SumUp | Chief of Staff
+- [ ] https://sumup.com/careers/positions/8498277002?gh_jid=8498277002 | SumUp | Data Analyst - CoreOps 
+- [ ] https://sumup.com/careers/positions/8168326002?gh_jid=8168326002 | SumUp | Data & Insights Analyst
+- [ ] https://sumup.com/careers/positions/8448674002?gh_jid=8448674002 | SumUp | Mid Data Analyst - Finance
+- [ ] https://sumup.com/careers/positions/8522383002?gh_jid=8522383002 | SumUp | Senior Analytics Engineer
+- [ ] https://sumup.com/careers/positions/8333836002?gh_jid=8333836002 | SumUp | Senior Analytics Engineer - RevOps
+- [ ] https://sumup.com/careers/positions/8498279002?gh_jid=8498279002 | SumUp | Senior Analytics Engineer - Risk Analytics
+- [ ] https://sumup.com/careers/positions/8482972002?gh_jid=8482972002 | SumUp | (Senior) Digital Analytics Specialist
+- [ ] https://sumup.com/careers/positions/8494925002?gh_jid=8494925002 | SumUp | Senior Product Data Analyst - Payments Tribe
+- [ ] https://sumup.com/careers/positions/8495675002?gh_jid=8495675002 | SumUp | SumUp Next — Business Analytics (Estágio)
+- [ ] https://wayve.firststage.co/jobs?gh_jid=8360866002 | Wayve | Commercial Strategy Manager
+- [ ] https://jobs.ashbyhq.com/synthesia/d1c1ffdc-4c67-416f-a6ff-6baefc7a158f | Synthesia | GTM Methodology Lead
+- [ ] https://jobs.ashbyhq.com/synthesia/c11f83bc-46db-4c7b-a2ea-38f2ace507ba | Synthesia | Senior Analytics Engineer
+- [ ] https://jobs.ashbyhq.com/synthesia/7fc7f0ac-7a05-4dba-9036-ffdb99b6a704 | Synthesia | Product Manager, Analytics (Senior/Lead-level)
+- [ ] https://jobs.ashbyhq.com/causaly/3937cb5a-b757-468e-8d5e-d6344c21b626 | Causaly | RevOps Manager
+- [ ] https://jobs.ashbyhq.com/lovable/dbfc5125-d45a-4178-be25-cccd4309ae16 | Lovable | GTM Recruiter
+- [ ] https://jobs.ashbyhq.com/lovable/56715dbe-a7a3-427d-90c7-338697891f6e | Lovable | GTM Engineer
+- [ ] https://jobs.ashbyhq.com/lovable/0c2305f7-6174-4f42-a22d-c8a39fa28c76 | Lovable | Analytics Engineer
+- [ ] https://jobs.ashbyhq.com/lovable/a804b92f-cd40-421a-8054-1cefb18f8712 | Lovable | Analytics Engineer - Marketing
+- [ ] https://jobs.ashbyhq.com/lovable/081be99e-95bf-4992-9cf2-d16371635ac1 | Lovable | Analytics Engineer - Finance
+- [ ] https://jobs.ashbyhq.com/lovable/332aab7e-e07a-4088-822b-1d78a458b7c4 | Lovable | Head of Strategic Operations
+- [ ] https://jobs.ashbyhq.com/lovable/1030f994-ee6b-4fca-b708-159582c6bafa | Lovable | Chief of Staff, Marketing
+- [ ] https://jobs.ashbyhq.com/lovable/107ae97c-d19f-4aa0-bdfa-0de0a30545d5 | Lovable | Chief of Staff, CEO
+- [ ] https://jobs.ashbyhq.com/legora/1382edae-77c5-4b16-b72e-e38f240a55e5 | Legora | Senior Analytics Engineer
+- [ ] https://jobs.ashbyhq.com/legora/9f578b74-ec54-481f-9cd5-f6a9cead5f26 | Legora | Director of GTM Systems & Architecture
+- [ ] https://jobs.ashbyhq.com/legora/aa34f6c5-273e-4749-9b9f-0b836a4d6334 | Legora | Senior Product Data Analyst
+- [ ] https://jobs.ashbyhq.com/legora/88acc5aa-2977-4323-b6f2-fdde79cf22f0 | Legora | Revenue Operations Manager
+- [ ] https://jobs.ashbyhq.com/legora/61e23c09-0599-4d6e-8507-29426014a55a | Legora | Senior Manager, FP&A
+- [ ] https://jobs.ashbyhq.com/legora/3f2559f4-5174-4b28-8a04-578829863c18 | Legora | Senior Analytics Engineer - Finance 
+- [ ] https://jobs.ashbyhq.com/legora/ea531754-7a09-4b8d-9419-cbca0d455528 | Legora | GTM Associate - Strategic Accounts
+- [ ] https://jobs.ashbyhq.com/legora/753e12dd-8379-412a-b43b-3fd4ad9ebdad | Legora | GTM Strategy & Planning Senior Analyst
+- [ ] https://jobs.ashbyhq.com/legora/37d72e91-1102-4387-bc5e-30241dffb2e0 | Legora | Revenue Operations Lead- EMEA
+- [ ] https://jobs.ashbyhq.com/legora/a465beed-5aac-4fdf-9a79-fca07c11fe3c | Legora | GTM Systems Analyst
+- [ ] https://jobs.ashbyhq.com/legora/9e1bbc17-3a5c-4a7b-851d-ebe85c24f9ad | Legora | Revenue Operations Senior Analyst – EMEA
+- [ ] https://jobs.ashbyhq.com/legora/acb1e41e-606d-44e1-a7d9-8486b416dabd | Legora | Data Analyst – GTM & Customer Success
+- [ ] https://jobs.ashbyhq.com/legora/e5a841b4-bd1d-4cc4-b4e4-381feaa71e3d | Legora | GTM Associate - EMEA
+- [ ] https://jobs.ashbyhq.com/legora/e70d904d-f300-420c-81d7-8374e0c21225 | Legora | FP&A Manager - Global
+- [ ] https://jobs.ashbyhq.com/legora/e62d75ab-dbe6-4b86-b8fd-5c3c6a3f5a18 | Legora | GTM Lead
+- [ ] https://jobs.ashbyhq.com/legora/0ca8ff9b-0338-4b1f-8113-15a37ddd0b0a | Legora | Director of Data Analytics and Business Systems
+- [ ] https://jobs.ashbyhq.com/legora/54ffa82a-f093-4a62-a092-9752f5031524 | Legora | GTM Manager - Strategic Accounts
+- [ ] https://job-boards.eu.greenhouse.io/amplemarket/jobs/4650038101 | Amplemarket | Senior Revenue Operations Manager
+- [ ] https://jobs.ashbyhq.com/perplexity/fed8d2c4-9c82-43ad-a168-434146c759ff | Perplexity | Member of Technical Staff (Analytics Engineer)
+- [ ] https://jobs.ashbyhq.com/claylabs/0bfc4016-f5b2-4957-a305-ec5dd96d4fa4 | Clay Labs | Sales Manager (GTME)
+- [ ] https://jobs.ashbyhq.com/claylabs/0df88e24-28da-4376-956d-926111832a32 | Clay Labs | Head of GTM Architecture
+- [ ] https://jobs.ashbyhq.com/claylabs/0944c931-d792-45f9-9d5f-eab2dacad4d8 | Clay Labs | GTME (Sales) Enablement
+- [ ] https://jobs.ashbyhq.com/claylabs/31d3597f-400e-4c12-9692-a5fb6f5e0d03 | Clay Labs | Data Analyst
+- [ ] https://jobs.ashbyhq.com/claylabs/26c9a251-b616-49f7-a489-4d393a02ea5f | Clay Labs | Forward Deployed GTME
+- [ ] https://jobs.ashbyhq.com/claylabs/84212160-462f-42a1-a9c2-b9b6428e945f | Clay Labs | Account Executive (GTME - New Business)
+- [ ] https://jobs.ashbyhq.com/claylabs/f50ce265-afa3-4da7-9d1b-f0b02256282c | Clay Labs | Go-To-Market Engineering (GTME) Ecosystems - Cohorts
+- [ ] https://jobs.ashbyhq.com/claylabs/6a716895-54fb-41f7-9cd5-13ff6a4085a4 | Clay Labs | Account Executive (GTME - High Velocity)
+- [ ] https://jobs.ashbyhq.com/claylabs/006f2c19-ee42-4d26-a9d5-bb1c28d1542f | Clay Labs | Deal Strategy & Ops
+- [ ] https://jobs.ashbyhq.com/claylabs/11523b92-635e-4865-8ed0-59ef4c91bd53 | Clay Labs | FP&A 
+- [ ] https://jobs.ashbyhq.com/claylabs/ed810aff-a513-4359-b6bb-08e50e80b131 | Clay Labs | Chief of Staff, Marketing
+- [ ] https://jobs.ashbyhq.com/claylabs/6579de6f-b5df-46df-bb73-e8d82955f293 | Clay Labs | Product Marketing (GTM)
+- [ ] https://jobs.ashbyhq.com/claylabs/7bd35c48-c394-46c8-98a1-f809fed007d8 | Clay Labs | Account Executive (GTME) - SMB/High Velocity
+- [ ] https://jobs.ashbyhq.com/claylabs/05d88dd4-372c-40b5-85c1-8fb8a53fb133 | Clay Labs | GTME Ecosystem - Ecosystem Programs Lead
+- [ ] https://jobs.ashbyhq.com/claylabs/0532ee84-60a2-4998-a461-eabc555ee4c8 | Clay Labs | GTME Ecosystem - GTME University Lead
+- [ ] https://jobs.ashbyhq.com/claylabs/9c58e923-3034-4d25-b820-2102769a77e1 | Clay Labs | GTME Ecosystem - GTME Talent Lead
+- [ ] https://jobs.ashbyhq.com/claylabs/b996c889-9985-4ff1-98c3-ebf6b60b8790 | Clay Labs | GTME Ecosystem - Community Strategy & Ops
+- [ ] https://jobs.ashbyhq.com/claylabs/1b1c004f-0e6a-41b6-bac3-971448b63a07 | Clay Labs | GTME Ecosystem - GTME & AI Teacher
+- [ ] https://jobs.ashbyhq.com/claylabs/45fbd224-6a30-4b8e-8938-139ae0a0127f | Clay Labs | GTME Ecosystem - Create Your Own Role
+- [ ] https://job-boards.greenhouse.io/hightouch/jobs/5823552004 | Hightouch | AI Operations, GTM
+- [ ] https://job-boards.greenhouse.io/hightouch/jobs/5829884004 | Hightouch | Head of Revenue Operations
+- [ ] https://jobs.ashbyhq.com/workos/70cedfd9-1ed8-4e4e-bc6a-9f0bbcc4756d | WorkOS | GTM - Enterprise Sales
+- [ ] https://jobs.ashbyhq.com/workos/afdd651f-c97a-4ba2-88af-c790eb9e1a1d | WorkOS | GTM - AI Native Sales
+- [ ] https://jobs.ashbyhq.com/workos/990c41b1-e3c3-4a75-83c2-ca916899c110 | WorkOS | GTM Engineer
+- [ ] https://jobs.ashbyhq.com/supabase/f9b0d8ca-16e3-481d-b41e-5453bbc77cc9 | Supabase | GTM Engineer
+- [ ] https://jobs.ashbyhq.com/supabase/a13f3149-ea55-4abf-8bcd-d53ed575bd37 | Supabase | GTM Compensation Lead 
+- [ ] https://jobs.lever.co/spotify/7374bb62-07bf-4541-8cb8-c7ea3c1fc41b | Spotify | Analyst, FP&A- Ads
+- [ ] https://jobs.lever.co/spotify/cc5ccf57-b851-4c25-8840-ed4cd0535c12 | Spotify | Analyst, Licensing Finance – FP&A
+- [ ] https://jobs.lever.co/spotify/cb90282e-0917-4219-99fd-8b5d7d5e3050 | Spotify | Data Analyst II – Performance Optimization Squad
+- [ ] https://jobs.lever.co/spotify/063a7916-cd2b-4e61-a332-30364edf5199 | Spotify | Data Scientist - Growth Analytics (Performance Marketing)
+- [ ] https://jobs.lever.co/spotify/fd0b87ca-dec2-4bec-8341-4911c88851b6 | Spotify | Engineering Manager II - Analytics Platform
+- [ ] https://jobs.lever.co/spotify/d4de4dc1-7e20-4e15-965e-4c0401e47c5a | Spotify | Engineering Manager II - Creator and Publisher Analytics
+- [ ] https://jobs.lever.co/spotify/fd3a40c6-8b33-4153-ae58-ee5882ad6b08 | Spotify | FP&A Analyst, Strategic Planning
+- [ ] https://jobs.lever.co/spotify/6fd139cd-e3cb-4913-91b2-b0af14b4c6f9 | Spotify | Manager, Financial Reporting
+- [ ] https://jobs.lever.co/spotify/6a026d34-6314-4090-b7b7-b528049d9088 | Spotify | Revenue Operations Analyst
+- [ ] https://jobs.lever.co/spotify/a7768944-809a-43bf-972e-7221d223331f | Spotify | Senior Analyst, FP&A, Music Publishing Deal Analysis
+- [ ] https://jobs.lever.co/spotify/f5640a1a-9917-4b31-9ec4-c3900a174792 | Spotify | Senior Manager, Revenue Forecasting & Intelligence
+- [ ] https://jobs.lever.co/spotify/1f0ccb2c-bf5f-49ee-936d-4a22e8725c2b | Spotify | Senior Program Analyst - GTM Ops
+- [ ] https://jobs.lever.co/pigment/fcf8094a-8356-43c1-b3ef-a58e35feb665 | Pigment | Growth Manager (GTM Engineer)
+- [ ] https://jobs.lever.co/pigment/19125f5d-b3b2-43f1-bc9f-ca60ff3e0e2d | Pigment | RPO - Talent Acquisition Manager GTM
+- [ ] https://jobs.lever.co/pigment/476dce0e-ff12-4719-954b-e6f22a0ad3d5 | Pigment | Talent Acquisition Manager GTM - New York
+- [ ] https://jobs.lever.co/pigment/1b87e2f6-31f0-467e-9f90-ab97dfe503f5 | Pigment | Talent Acquisition Manager GTM - Paris
+- [ ] https://jobs.lever.co/mistral/41262cfd-5a86-4645-b059-1de4ee9b9ccb | Mistral AI | Talent Acquisition (Engineering/Product/GTM/ Science) - EMEA
+- [ ] https://jobs.ashbyhq.com/decagon/e19bc04b-5f18-4047-b3cf-7cb47a610948 | Decagon | Senior GTM Recruiter
+- [ ] https://jobs.ashbyhq.com/decagon/49742dbb-55ae-4552-b19c-9fa97f2c1533 | Decagon | Senior Director, Strategy and Operations
+- [ ] https://jobs.ashbyhq.com/decagon/0e8a35cd-be75-436e-8407-f4e8dd2d2c59 | Decagon | GTM Enablement Manager 
+- [ ] https://jobs.lever.co/qonto/f2602376-f5ca-465d-9128-24c2e6e11976 | Qonto | Staff Data Analyst - AI Tooling
+
+- [ ] https://job-boards.greenhouse.io/intercom/jobs/7811880 | Intercom | Principal Engineer - Go-To-Market
+- [ ] https://job-boards.greenhouse.io/intercom/jobs/7808051 | Intercom | Senior Analytics Engineer
+- [ ] https://jobs.ashbyhq.com/sierra/569ba29b-de35-4bce-a16c-e27cb9b683ea | Sierra | GTM Operations Analyst, Agent Development
+- [ ] https://jobs.ashbyhq.com/sierra/2c5520b7-5914-480c-8706-d800fbe42935 | Sierra | Pricing Strategy and Operations
+- [ ] https://jobs.ashbyhq.com/langchain/825b6d91-bc5e-4165-8a7c-2022a2248f7e | LangChain | GTM Engineer
+- [ ] https://job-boards.greenhouse.io/celonis/jobs/7695045003?gh_jid=7695045003 | Celonis | Senior Management & Technology Consultant - AI & Process Analytics
+- [ ] https://n26.com/en-eu/careers/positions/7868515?gh_jid=7868515 | N26 | Product Manager - Data Governance & Analytics Engineering
+- [ ] https://jobs.ashbyhq.com/lovable/69c3e92a-1bff-498b-9cda-a78e267030ad | Lovable | Analytics Engineer
+- [ ] https://jobs.ashbyhq.com/legora/8f345c52-092e-495f-80fe-7413cb408180 | Legora | Senior Analytics Engineer - Finance 
+- [ ] https://jobs.ashbyhq.com/claylabs/7ee967d9-82eb-4a9a-ab49-617f608872c9 | Clay Labs | Account Executive (GTME - New Business)
+- [ ] https://jobs.ashbyhq.com/claylabs/741b403b-6581-4c55-ad98-03eb51d66795 | Clay Labs | Account Executive (GTME - High Velocity)
+- [ ] https://jobs.lever.co/pigment/b3483219-d576-40a5-8c05-f2dfe93a59f3 | Pigment | RPO - Talent Acquisition Manager GTM
+
+- [ ] https://job-boards.greenhouse.io/intercom/jobs/7807847 | Intercom | Senior Analytics Engineer
+- [ ] https://job-boards.greenhouse.io/celonis/jobs/7695050003?gh_jid=7695050003 | Celonis | Senior Management & Technology Consultant - AI & Process Analytics
+- [ ] https://jobs.ashbyhq.com/claylabs/a8a6642c-19a9-4d43-ba01-22608fb70e01 | Clay Labs | Account Executive (GTME - New Business)
+
+- [ ] https://jobs.ashbyhq.com/deepgram/2baf2ee6-3cb2-4d86-9623-165a959be79f | Deepgram | Director, Technical Accounting & Financial Reporting
+- [ ] https://getyourguide.careers/jobs/7897088?gh_jid=7897088 | GetYourGuide | Senior GTM Developer
+- [ ] https://careers.hellofresh.com/global/en/job/7434207?gh_jid=7434207 | HelloFresh | Senior Marketing Data Analyst
+- [ ] https://jobs.lever.co/pigment/5a1b4da5-a1c9-45ea-af96-f4ab188d8762 | Pigment | Program Manager, GTM Enablement
+- [ ] https://jobs.lever.co/spotify/d95e1989-9a1a-4853-95b1-ecdebf5f81ff | Spotify | Associate Analytics Engineer
+- [ ] https://jobs.ashbyhq.com/decagon/846db0ad-5a77-4993-b409-763aef27b68d | Decagon | Revenue Operations and Systems Associate
+- [ ] https://jobs.ashbyhq.com/claylabs/3115a0f7-0978-44ff-9ee7-b9bb82afacc2 | Clay Labs | GTME Ecosystem - Startup Programs Lead
+- [ ] https://jobs.ashbyhq.com/claylabs/454725ed-81e8-4252-992d-e16ee48621b9 | Clay Labs | GTM Enablement Program Manager, EMEA
+- [ ] https://jobs.ashbyhq.com/claylabs/a4cd530e-a99b-4c24-a2b7-f609ce3f59c1 | Clay Labs | Trainer, GTM Enablement
+
+- [ ] https://jobs.ashbyhq.com/cohere/8a5be85b-4185-46ae-bccb-a7fb20f0b84e | Cohere | Senior Financial Analyst - Workforce Planning & Forecasting
+
+- [ ] https://getyourguide.careers/jobs/7903241?gh_jid=7903241 | GetYourGuide | Senior Decision Scientist, Product Analytics
+
+- [ ] https://jobs.ashbyhq.com/deepgram/98bf5dd8-f42e-4158-9d53-8368f2fdcd99 | Deepgram | FP&A Manager
+- [ ] https://job-boards.greenhouse.io/anthropic/jobs/5215052008 | Anthropic | Amazon GTM Partnership, Startups
+- [ ] https://jobs.ashbyhq.com/elevenlabs/fef4499d-6191-43ad-b4f4-e646544f510d | ElevenLabs | GTM Recruiter
+- [ ] https://getyourguide.careers/jobs/7340592?gh_jid=7340592 | GetYourGuide | Senior Revenue Operations Manager 
+
+## Procesadas

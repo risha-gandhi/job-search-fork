@@ -18,7 +18,7 @@ Eres un worker de evaluación de ofertas de empleo for the candidate (read name 
 | llms.txt | `llms.txt (if exists)` | SIEMPRE |
 | article-digest.md | `article-digest.md (project root)` | SIEMPRE (proof points) |
 | i18n.ts | `i18n.ts (if exists, optional)` | Solo entrevistas/deep |
-| cv-template.html | `templates/cv-template.html` | Para PDF |
+| cv-template-preferred.html | `templates/cv-template-preferred.html` | Para PDF (USER PREFERRED — B&W Times New Roman) |
 | generate-pdf.mjs | `generate-pdf.mjs` | Para PDF |
 
 **REGLA: NUNCA escribir en cv.md ni i18n.ts.** Son read-only.
@@ -218,77 +218,97 @@ Donde `{company-slug}` es el nombre de empresa en lowercase, sin espacios, con g
 
 ### Paso 4 — Generar PDF
 
-1. Lee `cv.md` + `i18n.ts`
+1. Lee `cv.md` (use TIGHTER bullet versions — see notes below)
 2. Extrae 15-20 keywords del JD
-3. Detecta idioma del JD → idioma del CV (EN default)
-4. Detecta ubicación empresa → formato papel: US/Canada → `letter`, resto → `a4`
+3. Idioma siempre EN (US-focused search)
+4. Formato siempre `letter` (US-focused)
 5. Detecta arquetipo → adapta framing
-6. Reescribe Professional Summary inyectando keywords
-7. Selecciona top 3-4 proyectos más relevantes
-8. Reordena bullets de experiencia por relevancia al JD
-9. Construye competency grid (6-8 keyword phrases)
-10. Inyecta keywords en logros existentes (**NUNCA inventa**)
-11. Genera HTML completo desde template (lee `templates/cv-template.html`)
-12. Escribe HTML a `/tmp/cv-candidate-{company-slug}.html`
-13. Ejecuta:
+6. Reescribe Summary: max 4 lines, BI/analytics-focused, role-tailored
+7. Reordena bullets de experiencia por relevancia al JD
+8. Inyecta keywords en logros existentes (**NUNCA inventa**)
+9. Genera HTML completo desde template (lee `templates/cv-template-preferred.html` — USER PREFERRED, NOT cv-template.html)
+10. Escribe HTML a `/tmp/cv-risha-gandhi-{company-slug}.html`
+11. Ejecuta:
 ```bash
 node generate-pdf.mjs \
-  /tmp/cv-candidate-{company-slug}.html \
-  output/cv-candidate-{company-slug}-{{DATE}}.pdf \
-  --format={letter|a4}
+  /tmp/cv-risha-gandhi-{company-slug}.html \
+  cv-risha-gandhi-{company-slug}.pdf \
+  --format=letter \
+  --output-dir=output/{company-slug}/{role-slug}/
 ```
-14. Reporta: ruta PDF, nº páginas, % cobertura keywords
+12. Reporta: ruta PDF, nº páginas, % cobertura keywords
 
 **Reglas ATS:**
 - Single-column (sin sidebars)
-- Headers estándar: "Professional Summary", "Work Experience", "Education", "Skills", "Certifications", "Projects"
+- Headers estándar: "Technical Skills", "Experience", "Education" (only these 3 sections)
 - Sin texto en imágenes/SVGs
 - Sin info crítica en headers/footers
 - UTF-8, texto seleccionable
 - Keywords distribuidas: Summary (top 5), primer bullet de cada rol, Skills section
 
-**Diseño:**
-- Fonts: Space Grotesk (headings, 600-700) + DM Sans (body, 400-500)
-- Fonts self-hosted: `fonts/`
-- Header: Space Grotesk 24px bold + gradiente cyan→purple 2px + contacto
-- Section headers: Space Grotesk 13px uppercase, color cyan `hsl(187,74%,32%)`
-- Body: DM Sans 11px, line-height 1.5
-- Company names: purple `hsl(270,70%,45%)`
-- Márgenes: 0.6in
-- Background: blanco
+**Diseño (USER PREFERRED — locked):**
+- Font family: Times New Roman (serif), B&W only
+- Body: 13.5px, line-height 1.3
+- Name (H1): 28px bold uppercase, centered
+- Contact row: 13.5px, dot-separated, centered, links underlined black
+- Summary: 13.5px, 4 lines max
+- Section headers: 15.5px bold uppercase, 1.5px bottom border
+- Skills: 13.5px with bold category labels
+- Company/title/location/dates: 13.5px (company+location bold, title+dates italic)
+- Bullets: 13px disc, line-height 1.3, padding-left 20px
+- Education school: 13.5px italic; details: 13px; 18px gap between schools
+- Page padding: 0.2in top, 0in sides, 0.15in bottom
+- NO colors, NO gradients, NO competency grid, NO projects section, NO em dashes
+
+**Bullet content notes (use TIGHTER versions, not the long variants from cv.md):**
+- iCapital allocation: "via dbt models in Snowflake, visualized in Tableau" (not "implemented via dbt (SQL) models materialized in Snowflake")
+- WMG team: "(3 direct reports)" (not 2)
+- WMG Discovery Mode: "Led large-scale controlled experimental and ROI analyses"
+- WMG forecast: "quarterly business review materials" (drop "monthly and")
 
 **Estrategia keyword injection (ético):**
 - Reformular experiencia real con vocabulario exacto del JD
 - NUNCA añadir skills the candidate doesn't have
-- Ejemplo: JD dice "RAG pipelines" y CV dice "LLM workflows with retrieval" → "RAG pipeline design and LLM orchestration workflows"
 
-**Template placeholders (en cv-template.html):**
+**Template placeholders (en cv-template-preferred.html):**
 
 | Placeholder | Contenido |
 |-------------|-----------|
-| `{{LANG}}` | `en` o `es` |
-| `{{PAGE_WIDTH}}` | `8.5in` (letter) o `210mm` (A4) |
-| `{{NAME}}` | (from profile.yml) |
-| `{{EMAIL}}` | (from profile.yml) |
-| `{{LINKEDIN_URL}}` | (from profile.yml) |
-| `{{LINKEDIN_DISPLAY}}` | (from profile.yml) |
-| `{{PORTFOLIO_URL}}` | (from profile.yml) |
-| `{{PORTFOLIO_DISPLAY}}` | (from profile.yml) |
-| `{{LOCATION}}` | (from profile.yml) |
-| `{{SECTION_SUMMARY}}` | Professional Summary / Resumen Profesional |
-| `{{SUMMARY_TEXT}}` | Summary personalizado con keywords |
-| `{{SECTION_COMPETENCIES}}` | Core Competencies / Competencias Core |
-| `{{COMPETENCIES}}` | `<span class="competency-tag">keyword</span>` × 6-8 |
-| `{{SECTION_EXPERIENCE}}` | Work Experience / Experiencia Laboral |
-| `{{EXPERIENCE}}` | HTML de cada trabajo con bullets reordenados |
-| `{{SECTION_PROJECTS}}` | Projects / Proyectos |
-| `{{PROJECTS}}` | HTML de top 3-4 proyectos |
-| `{{SECTION_EDUCATION}}` | Education / Formación |
-| `{{EDUCATION}}` | HTML de educación |
-| `{{SECTION_CERTIFICATIONS}}` | Certifications / Certificaciones |
-| `{{CERTIFICATIONS}}` | HTML de certificaciones |
-| `{{SECTION_SKILLS}}` | Skills / Competencias |
-| `{{SKILLS}}` | HTML de skills |
+| `{{LANG}}` | `en` |
+| `{{PAGE_WIDTH}}` | `8.5in` |
+| `{{NAME}}` | `RISHA GANDHI` |
+| `{{EMAIL}}` | `rishagandhi24@gmail.com` |
+| `{{PHONE}}` | `(206)-600-8315` |
+| `{{LOCATION}}` | `New York, NY` |
+| `{{LINKEDIN_URL}}` | `https://linkedin.com/in/risha-gandhi/` |
+| `{{LINKEDIN_DISPLAY}}` | `linkedin.com/in/risha-gandhi/` |
+| `{{SUMMARY_TEXT}}` | 4-line max summary tailored to role |
+| `{{SKILLS}}` | 2 `<div class="skills-row">` rows |
+| `{{EXPERIENCE}}` | iCapital + WMG + Liberty Mutual jobs |
+| `{{EDUCATION}}` | UW Seattle + UNL with 18px gap |
+
+### Paso 4.5 — Cover Letter (only if score >= 4.0)
+
+If the global score is >= 4.0/5, generate a cover letter:
+
+1. Read `modes/cover-letter.md` for full instructions
+2. Read `templates/cover-letter-template.html` for the HTML template
+3. Read `config/profile.yml` for candidate contact info
+4. Using the evaluation from Blocks B + E, write a 3-paragraph cover letter (max 300 words):
+   - **Opening**: Specific hook about the company/role — why THIS role
+   - **Middle**: 2-3 proof points mapped to JD requirements (from cv.md + article-digest.md)
+   - **Closing**: Forward-looking, invitation to conversation
+5. Tone: "I'm choosing you" — confident, specific, no filler phrases, no em dashes
+6. Fill the template placeholders and write HTML to `/tmp/cover-letter-{company-slug}.html`
+7. Generate PDF:
+```bash
+node generate-pdf.mjs \
+  /tmp/cover-letter-{company-slug}.html \
+  output/{company-slug}/{role-slug}/cover-letter-{{DATE}}.pdf \
+  --format=letter
+```
+
+If score < 4.0, skip this step entirely.
 
 ### Paso 5 — Tracker Line
 

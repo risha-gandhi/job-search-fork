@@ -1,29 +1,11 @@
-# Personal data (user fills these)
-data/applications.md
-data/pipeline.md
-data/scan-history.tsv
-reports/*.md
-!reports/.gitkeep
-output/*
-!output/.gitkeep
-batch/logs/*
-!batch/logs/.gitkeep
+# Generated / transient
+.resolved-prompt-*
 batch/batch-state.tsv
 batch/batch-input.tsv
-batch/tracker-additions/**/*.tsv
-!batch/tracker-additions/.gitkeep
-jds/*
-!jds/.gitkeep
-
-# User config and customization (never auto-updated)
-config/profile.yml
-portals.yml
-modes/_profile.md
+batch/logs/*
+!batch/logs/.gitkeep
 .update-dismissed
 .update-lock
-
-# Generated
-.resolved-prompt-*
 node_modules/
 bun.lock
 
@@ -35,5 +17,6 @@ bun.lock
 # Claude Code local
 .claude/settings.local.json
 .claude/memory/
+.claude/worktrees/
 career-dashboard
 package-lock.json

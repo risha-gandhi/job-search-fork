@@ -1,0 +1,37 @@
+# Companies known to NOT sponsor H-1B visas
+# Source: myvisajobs.com, direct experience, community reports
+# Update this list as you learn about sponsorship policies
+#
+# Format: company name (case-insensitive match against scan results)
+# Add notes for context
+
+non_sponsors:
+  # Add companies here as you discover them
+  # - name: "Example Corp"
+  #   source: "JD states 'must be authorized to work in the US without sponsorship'"
+  #   date_added: "2026-05-07"
+  []
+
+# Companies confirmed to sponsor H-1B
+# (informational only, not used for filtering)
+confirmed_sponsors:
+  - name: "Google"
+    source: "Known major sponsor"
+  - name: "Netflix"
+    source: "Known major sponsor"
+  - name: "Anthropic"
+    source: "Known sponsor"
+  - name: "Meta"
+    source: "Known major sponsor"
+  - name: "Salesforce"
+    source: "Known major sponsor"
+  - name: "Spotify"
+    source: "Known sponsor"
+  - name: "Stripe"
+    source: "Known sponsor"
+  - name: "Datadog"
+    source: "Known sponsor"
+  - name: "Snowflake"
+    source: "Known sponsor"
+  - name: "Databricks"
+    source: "Known sponsor"
